@@ -1,0 +1,61 @@
+# Career-Ops Profile Configuration
+
+candidate:
+  full_name: "Manish Badugu"
+  email: "badugu.m7@gmail.com"
+  phone: "901-286-5497"
+  location: "United States"
+  linkedin: ""
+  portfolio_url: ""
+  github: ""
+  twitter: ""
+
+target_roles:
+  primary:
+    - "Data Engineer"
+    - "Cloud Data Engineer"
+    - "ETL Developer"
+  archetypes:
+    - name: "Data Engineer"
+      level: "Mid-level"
+      fit: "primary"
+    - name: "Cloud Data Engineer"
+      level: "Mid-level"
+      fit: "primary"
+    - name: "Data Integration Engineer"
+      level: "Mid-level"
+      fit: "secondary"
+
+narrative:
+  headline: "Data Engineer focused on scalable ETL, cloud pipelines, and data quality"
+  exit_story: "Built enterprise data pipelines across batch and near real-time systems, with strengths in SQL, Python, Spark, Airflow, and GCP."
+  superpowers:
+    - "Building scalable ETL and ELT pipelines"
+    - "Improving data quality, monitoring, and fault tolerance"
+    - "Optimizing SQL and distributed processing performance"
+    - "Collaborating with analytics and business teams on reliable data models"
+  proof_points:
+    - name: "Enterprise ETL platform"
+      url: ""
+      hero_metric: "Processed 5+ TB/day for analytics and reporting"
+    - name: "Reusable Python ingestion framework"
+      url: ""
+      hero_metric: "Improved pipeline development efficiency by 30%"
+    - name: "Distributed Spark optimization"
+      url: ""
+      hero_metric: "Improved transformation performance by 40%"
+    - name: "SQL and partition optimization"
+      url: ""
+      hero_metric: "Reduced query cost by 25%"
+
+compensation:
+  target_range: "Market aligned"
+  currency: "USD"
+  minimum: "Market aligned"
+  location_flexibility: "Open to United States roles"
+
+location:
+  country: "United States"
+  city: ""
+  timezone: "America/Chicago"
+  visa_status: "Not specified"

@@ -1,0 +1,30 @@
+candidate:
+  first_name: "Manish"
+  last_name: "Badugu"
+  preferred_name: "Manish"
+  email: "badugu.m7@gmail.com"
+  phone: "901-286-5497"
+  country: "United States"
+  city: "Memphis, TN"
+  linkedin: ""
+
+greenhouse:
+  worked_for_sony_previously: "No"
+  authorized_to_work_us: "No"
+  requires_sponsorship: "Yes"
+  needs_relocation_assistance: "No"
+  related_to_sie_employee: "No"
+  related_employee_details: ""
+  certify_application_true: "Yes"
+
+  gender: "I don't wish to answer"
+  gender_identity: "I don't wish to answer"
+  pronouns: "I don't wish to answer"
+  sexual_orientation: "I don't wish to answer"
+  hispanic_latinx: "I don't wish to answer"
+  race_ethnicity: "I don't wish to answer"
+  protected_veteran: "I don't wish to answer"
+  disability: "I don't wish to answer"
+
+  retain_data_for_future_roles: false
+  consent_demographic_processing: false

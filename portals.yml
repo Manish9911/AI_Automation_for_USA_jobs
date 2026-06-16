@@ -1,0 +1,48 @@
+title_filter:
+  positive:
+    - "Data Engineer"
+    - "Cloud Data Engineer"
+    - "ETL Developer"
+    - "ETL Engineer"
+    - "Data Integration Engineer"
+    - "Data Pipeline Engineer"
+    - "Big Data Engineer"
+    - "Analytics Engineer"
+    - "GCP Data Engineer"
+    - "Spark Engineer"
+  negative:
+    - "Intern"
+    - "Junior"
+    - "Sales"
+    - "Marketing"
+    - "Frontend"
+    - "Mobile"
+    - "iOS"
+    - "Android"
+    - "Blockchain"
+    - "Web3"
+    - "Mainframe"
+  seniority_boost:
+    - "Data Engineer II"
+    - "Mid"
+    - "Senior"
+    - "Lead"
+
+search_queries:
+  - name: Greenhouse - Data Engineer
+    query: 'site:boards.greenhouse.io OR site:job-boards.greenhouse.io "Data Engineer" "Python" "SQL" "Spark" remote OR "United States"'
+    enabled: true
+  - name: Lever - Data Engineer
+    query: 'site:jobs.lever.co "Data Engineer" "ETL" "Python" "SQL" remote OR "United States"'
+    enabled: true
+  - name: Ashby - Data Engineer
+    query: 'site:jobs.ashbyhq.com "Data Engineer" "GCP" OR "BigQuery" OR "Airflow" remote'
+    enabled: true
+  - name: Cloud Data Engineer
+    query: '"Cloud Data Engineer" "Python" "SQL" "GCP" OR "AWS" OR "Azure" remote OR "United States"'
+    enabled: true
+  - name: ETL Developer
+    query: '"ETL Developer" OR "ETL Engineer" "Python" "SQL" "Data Engineer" remote OR "United States"'
+    enabled: true
+
+tracked_companies: []
